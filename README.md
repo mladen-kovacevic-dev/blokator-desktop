@@ -2,6 +2,8 @@
 
 A **C# / .NET 8** Windows desktop utility paired with a **Chromium Manifest V3** extension (`Blokator Guard`) for distraction-free focus, DNS-level adult content protection, short-form feed redirection (YouTube Shorts, Instagram Reels, TikTok), and tracker/ad blocking.
 
+![Blokator Desktop — Cyber Neon Control Center & Architecture Preview](docs/desktop-ui.png)
+
 ## Architecture & Key Features
 
 - **System DNS Protection (`DnsProxy.cs` / `SystemProtection.cs`):** Configures adapters to use public family-filtering DNS servers instead of an intrusive `127.0.0.1` proxy so connectivity remains stable even after closing the desktop UI.
