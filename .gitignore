@@ -1,0 +1,13 @@
+bin/
+obj/
+dist/
+dist-autoskip/
+network-restore-backup/
+browser-extension/dist/
+.vs/
+*.user
+*.suo
+*.pem
+*.crx
+*.zip
+*.log

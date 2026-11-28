@@ -1,0 +1,28 @@
+# Seed list for adult/pornographic domains.
+# One domain per line. Subdomains are matched automatically.
+adultfriendfinder.com
+beeg.com
+brazzers.com
+chaturbate.com
+eporner.com
+erome.com
+faphouse.com
+hclips.com
+livejasmin.com
+manyvids.com
+motherless.com
+onlyfans.com
+porn.com
+pornhub.com
+redgifs.com
+redtube.com
+spankbang.com
+stripchat.com
+thumbzilla.com
+tnaflix.com
+tube8.com
+txxx.com
+xnxx.com
+xhamster.com
+xvideos.com
+youporn.com

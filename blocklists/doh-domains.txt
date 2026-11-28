@@ -1,0 +1,16 @@
+# DNS-over-HTTPS endpoints that can bypass system DNS filtering.
+# One domain per line. Subdomains are matched automatically.
+cloudflare-dns.com
+dns.google
+dns.google.com
+dns.quad9.net
+doh.opendns.com
+doh.familyshield.opendns.com
+doh.cleanbrowsing.org
+security.cloudflare-dns.com
+family.cloudflare-dns.com
+dns.adguard-dns.com
+unfiltered.adguard-dns.com
+family.adguard-dns.com
+dns.nextdns.io
+use-application-dns.net

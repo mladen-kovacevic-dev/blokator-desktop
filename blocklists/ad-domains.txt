@@ -1,0 +1,19 @@
+# Seed list for ad/tracker domains.
+# One domain per line. Subdomains are matched automatically.
+2mdn.net
+ad.doubleclick.net
+adservice.google.com
+ads.youtube.com
+ads.tiktok.com
+ads-api.tiktok.com
+analytics.tiktok.com
+doubleclick.net
+googleadservices.com
+googlesyndication.com
+googletagmanager.com
+googletagservices.com
+imasdk.googleapis.com
+pagead2.googlesyndication.com
+pubads.g.doubleclick.net
+securepubads.g.doubleclick.net
+stats.g.doubleclick.net

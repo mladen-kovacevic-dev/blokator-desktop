@@ -1,0 +1,21 @@
+# domain address note
+# These force SafeSearch / Restricted Mode through DNS where providers support it.
+www.google.com 216.239.38.120 google-safesearch
+google.com 216.239.38.120 google-safesearch
+www.google.rs 216.239.38.120 google-safesearch
+google.rs 216.239.38.120 google-safesearch
+www.google.ba 216.239.38.120 google-safesearch
+google.ba 216.239.38.120 google-safesearch
+www.google.hr 216.239.38.120 google-safesearch
+google.hr 216.239.38.120 google-safesearch
+www.google.me 216.239.38.120 google-safesearch
+google.me 216.239.38.120 google-safesearch
+www.google.de 216.239.38.120 google-safesearch
+google.de 216.239.38.120 google-safesearch
+www.google.co.uk 216.239.38.120 google-safesearch
+google.co.uk 216.239.38.120 google-safesearch
+www.youtube.com 216.239.38.119 youtube-restricted
+m.youtube.com 216.239.38.119 youtube-restricted
+youtubei.googleapis.com 216.239.38.119 youtube-restricted
+youtube.googleapis.com 216.239.38.119 youtube-restricted
+www.youtube-nocookie.com 216.239.38.119 youtube-restricted
